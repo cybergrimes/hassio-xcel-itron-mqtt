@@ -1,9 +1,11 @@
 name: Build Edge Addon
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main
+      - test/retain-fix
     paths:
       - "xcel-itron-mqtt-edge/**"
 
